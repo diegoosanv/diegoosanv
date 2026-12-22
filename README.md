@@ -1,83 +1,177 @@
 <div align="center">
-  <h1>Hi, I'm Diego </h1>
+  <h1>Hi, I'm Diego</h1>
   <p>
-    <strong>3rd-semester Actuarial Science & Data Science student</strong> at Universidad Michoacana de San Nicolás de Hidalgo (UMSNH).<br/>
-    Focused on turning mathematical, statistical, and ML models into reproducible, production-ready systems.
+    <strong>4th-semester Actuarial Science & Data Science student</strong> at Universidad Michoacana de San Nicolás de Hidalgo (UMSNH).<br/>
+    I like building projects around statistics, machine learning, geospatial data, and local AI.
   </p>
-  <p><em>“Turning mathematical thinking into intelligent solutions.”</em></p>
-  <p> Based in Mexico ·  Spanish (Native) · English</p>
+  <p>Mexico · Spanish (Native) · English</p>
+  <p>
+    <a href="mailto:diegoville227@icloud.com">
+      <img src="https://img.shields.io/badge/Email-diegoville227%40icloud.com-3B82F6?style=for-the-badge&logo=icloud&logoColor=white" alt="Email" />
+    </a>
+  </p>
 </div>
 
 ---
 
 ### About Me
 
--  Studying **Actuarial Science & Data Science** (3rd semester) with a strong focus on quantitative rigor and end-to-end engineering.
--  Comfortable working natively in **Linux CLI**, **SQL**, and Git to take ideas beyond notebooks into real systems.
--  **AI-Assisted Engineering:** I use AI tools and agentic CLI workflows (including **`agy` CLI**, Gemini API, Ollama, and `llama.cpp`) as productivity multipliers to design architecture, write tests, document, and iterate faster.
--  **Core Interests:** Quantitative Finance & Risk Analytics · Geospatial Data Science · Machine Learning & Deep Learning · Local AI & LLMs (RAG/Agents) · Applied Mathematics, Probability & Optimization.
--  **Currently working on:** Geospatial & actuarial analysis (*Índice OXXO* research paper in LaTeX), local AI agent workflows, and actuarial modeling in R.
--  **Goal:** Build a career in actuarial/quantitative risk analytics and applied AI.
--  **Open to:** Research collaborations, internships, and open-source projects.
+- Studying **Actuarial Science & Data Science** (4th semester) at UMSNH.
+- I enjoy taking math and data ideas past notebooks by building small apps, scripts, and automations in **Python**, **SQL**, and **Linux**.
+- I use AI tools and CLI workflows (`agy` CLI, Ollama, `llama.cpp`, Gemini API) as part of my daily workflow to prototype, test, and document faster.
+- **Main interests:** actuarial & risk modeling, geospatial data, machine learning, and local LLMs.
+- **Open to:** internships, research collaborations, and open-source projects.
 
 ---
 
-###  Featured Projects
+### Projects
 
-- ** Índice OXXO (Geospatial Research & Applied Statistics):** Spatial analysis of commercial density, 400m pedestrian coverage, and correlation with INEGI/DENUE economic data across 31 Mexican state capitals and 16 CDMX boroughs. Built with metric reprojection (`EPSG:6372`), algebraic dependency filtering in correlation matrices, Folium maps, automated daily `systemd` execution, and a LaTeX research paper.
-- ** Algorithmic Trading Bot (Quantitative Finance & Risk):** Automated trading system integrated with Interactive Brokers (`ib_insync` + IBC). Features `TimeSeriesSplit` + `GridSearchCV`, expanding Walk-Forward validation, portfolio metrics (CAGR, Sharpe Ratio, Max Drawdown, Profit Factor), ATR-based Trailing Stop, and an independent `RiskManager` kill-switch.
-- ** POS & Analytics Platform (End-to-End Business ML):** Full-stack SMB system (FastAPI, SQLAlchemy, SQL, Streamlit, PWA) powered by **quantile regression forecasting (P10/P50/P90)** for demand/inventory, **CUSUM** statistical process control for cash-register anomaly detection, and a hybrid WhatsApp expense parser using Gemini Flash.
-- ** JAM & ATLAS (Local AI, RAG & CI/CD):** Privacy-first offline assistants built with ChromaDB vector memory, local LLM inference (`llama.cpp` / Ollama), hardware detection, Cython compilation, and automated Windows builds via GitHub Actions.
-- ** F1 Autonomous Agent (DQN) & Hemibrain Connectome:** Deep Q-Learning agent with Experience Replay and raycasting (TensorFlow / Keras), alongside real neuroscience graph analysis using NetworkX and Plotly.
-
----
-
-###  Tech Stack & Tools
-
-- **Languages & Databases:** Python, R, **SQL** (PostgreSQL / SQLite), Bash, LaTeX.
-- **Data Science, ML & Geospatial:** Pandas, NumPy, Scikit-learn, SciPy, GeoPandas, TensorFlow/Keras, Folium, Streamlit, Plotly, NetworkX.
-- **AI-Assisted Development & Local AI:** **`agy` CLI**, AI-assisted architecture/testing workflows, Ollama, `llama.cpp`, ChromaDB (RAG), Gemini API.
-- **Backend & Systems:** FastAPI, SQLAlchemy, Git, GitHub Actions, **Linux CLI** (Ubuntu, `systemd`, `cron`, automation).
-
-<p align="center">
-  <!-- Languages & SQL -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42" height="42" alt="Python" title="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" width="42" height="42" alt="R" title="R" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="42" height="42" alt="SQLite" title="SQLite" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="42" height="42" alt="Bash / CLI" title="Bash / Linux CLI" />
-  <br/><br/>
-  <!-- Data Science & ML -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="42" height="42" alt="NumPy" title="NumPy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="42" height="42" alt="Pandas" title="Pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="42" height="42" alt="Matplotlib" title="Matplotlib" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="42" height="42" alt="Scikit-learn" title="Scikit-learn" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="42" height="42" alt="TensorFlow" title="TensorFlow" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="42" height="42" alt="Streamlit" title="Streamlit" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" width="42" height="42" alt="Plotly" title="Plotly" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="42" height="42" alt="Jupyter" title="Jupyter" />
-  <br/><br/>
-  <!-- Backend, Linux & Tools -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="42" height="42" alt="FastAPI" title="FastAPI" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="42" height="42" alt="Linux" title="Linux" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="42" height="42" alt="Ubuntu" title="Ubuntu" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git" title="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="42" height="42" alt="GitHub Actions" title="GitHub Actions" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code" title="VS Code" />
-</p>
+| Project | What it does | Stack |
+|---|---|---|
+| **Índice OXXO** | Geospatial and statistical analysis of commercial density, 400m walking coverage, and INEGI/DENUE economic data across Mexican state capitals and CDMX boroughs, written up in LaTeX. | Python, GeoPandas, Folium, LaTeX |
+| **[CajaViva](https://github.com/diegoosanv/cajaviva)** | CoDi payment PWA for small businesses in Mexico with webhook confirmation and receipt verification to prevent fake screenshots and duplicate charges. | FastAPI, React, PostgreSQL, Docker |
+| **POS & Analytics Platform** | Small-business point-of-sale and analytics app with quantile demand forecasting (P10/P50/P90), CUSUM anomaly checks, and a WhatsApp expense parser. | FastAPI, SQL, Streamlit, Gemini API |
+| **[JAM](https://github.com/diegoosanv/jam_assistant) & ATLAS** | Local, offline AI assistants with vector memory (ChromaDB), local LLM inference, and automated builds via GitHub Actions. | Python, llama.cpp, Ollama, ChromaDB |
+| **Algorithmic Trading Bot** | Trading bot connected to Interactive Brokers with walk-forward backtesting, portfolio metrics (Sharpe, drawdown, CAGR), and a separate risk kill-switch. | Python, Scikit-learn, ib_insync |
+| **[F1 DQN Agent](https://github.com/diegoosanv/red_neuronal_f1) & Connectome** | Deep Q-Learning agent with raycasting alongside graph analysis on the Hemibrain connectome dataset. | TensorFlow/Keras, NetworkX, Plotly |
 
 ---
 
-###  Currently Exploring & Learning
-
--  **Actuarial Modeling & Insurance Analytics in R:** Mortality tables (INEGI), GLM frequency-severity models, Quarto, and Shiny.
--  **Time Series & Probabilistic Forecasting:** Quantile modeling, risk intervals, and statistical process control.
--  **Bayesian Statistics & Numerical Methods:** Computational methods applied to stochastic and differential models.
--  **Local Agentic Architectures:** Optimizing inference and AI-assisted developer automation directly from the CLI.
-
-
+<details open>
+<summary><h3>Tech Stack & Tools</h3></summary>
 
 <div align="center">
-  <p><em>Thanks for visiting my profile. 
-  Contact: diegoville227@icloud.com</em></p>
+<table>
+  <tr>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=py" width="48"><br>
+      <b>Python</b><br>
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"><br>
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"><br>
+      <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white">
+    </td>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=r" width="48"><br>
+      <b>R</b><br>
+      <img src="https://img.shields.io/badge/Statistics-276DC3?style=flat-square"><br>
+      <img src="https://img.shields.io/badge/Data_Analysis-276DC3?style=flat-square">
+    </td>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=postgres" width="48"><br>
+      <b>SQL</b><br>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"><br>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
+    </td>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=latex" width="48"><br>
+      <b>LaTeX</b><br>
+      <img src="https://img.shields.io/badge/Papers_%26_Docs-008080?style=flat-square">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=sklearn" width="48"><br>
+      <b>Scikit-learn</b><br>
+      <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square">
+    </td>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=tensorflow" width="48"><br>
+      <b>TensorFlow</b><br>
+      <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white">
+    </td>
+    <td align="center" width="150">
+      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="48" height="48"><br>
+      <b>Streamlit</b><br>
+      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white"><br>
+      <img src="https://img.shields.io/badge/Folium-77B829?style=flat-square">
+    </td>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=jupyter" width="48"><br>
+      <b>Jupyter</b><br>
+      <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square"><br>
+      <img src="https://img.shields.io/badge/NetworkX-4B5563?style=flat-square">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=fastapi" width="48"><br>
+      <b>FastAPI</b><br>
+      <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white"><br>
+      <img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square">
+    </td>
+    <td align="center" width="150">
+      <img src="https://cdn.simpleicons.org/ollama/737373" width="48" height="48"><br>
+      <b>Local AI & LLMs</b><br>
+      <img src="https://img.shields.io/badge/llama.cpp-374151?style=flat-square"><br>
+      <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square"><br>
+      <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white">
+    </td>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=linux" width="48"><br>
+      <b>Linux</b><br>
+      <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white"><br>
+      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"><br>
+      <img src="https://img.shields.io/badge/systemd_%26_cron-4B5563?style=flat-square">
+    </td>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=git" width="48"><br>
+      <b>Git & Dev</b><br>
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"><br>
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square">
+    </td>
+  </tr>
+</table>
+</div>
+
+</details>
+
+<details open>
+<summary><h3>Currently Learning</h3></summary>
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="150">
+      <img src="https://cdn.simpleicons.org/quarto/75AADB" width="48" height="48"><br>
+      <b>Actuarial R</b><br>
+      <img src="https://img.shields.io/badge/Mortality_Tables-276DC3?style=flat-square"><br>
+      <img src="https://img.shields.io/badge/GLMs-276DC3?style=flat-square"><br>
+      <img src="https://img.shields.io/badge/Quarto_%26_Shiny-75AADB?style=flat-square&logo=quarto&logoColor=white">
+    </td>
+    <td align="center" width="150">
+      <img src="https://cdn.simpleicons.org/scipy/8CAAE6" width="48" height="48"><br>
+      <b>Forecasting</b><br>
+      <img src="https://img.shields.io/badge/Quantile_Models-F7931E?style=flat-square"><br>
+      <img src="https://img.shields.io/badge/Risk_Intervals-D97706?style=flat-square"><br>
+      <img src="https://img.shields.io/badge/Process_Control-4B5563?style=flat-square">
+    </td>
+    <td align="center" width="150">
+      <img src="https://cdn.simpleicons.org/sympy/6DBE45" width="48" height="48"><br>
+      <b>Bayesian & Math</b><br>
+      <img src="https://img.shields.io/badge/Bayesian_Stats-8CAAE6?style=flat-square"><br>
+      <img src="https://img.shields.io/badge/Stochastic_Models-6366F1?style=flat-square"><br>
+      <img src="https://img.shields.io/badge/Numerical_Methods-4F46E5?style=flat-square">
+    </td>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=bash" width="48"><br>
+      <b>Local Agents</b><br>
+      <img src="https://img.shields.io/badge/Local_Inference-374151?style=flat-square"><br>
+      <img src="https://img.shields.io/badge/Agent_Workflows-6B7280?style=flat-square"><br>
+      <img src="https://img.shields.io/badge/CLI_Automation-4EAA25?style=flat-square&logo=gnubash&logoColor=white">
+    </td>
+  </tr>
+</table>
+</div>
+
+</details>
+
+- **Actuarial modeling in R:** mortality tables (INEGI), GLM frequency-severity models, Quarto, and Shiny.
+- **Time series & forecasting:** quantile modeling, risk intervals, and statistical process control.
+- **Bayesian statistics & numerical methods:** computational approaches for stochastic and differential models.
+- **Local agents & CLI workflows:** optimizing local inference and CLI automation.
+
+---
+
+<div align="center">
+  <p><sub>Thanks for stopping by.</sub></p>
 </div>
